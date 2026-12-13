@@ -1,2 +1,2 @@
 # Adversarial Machine Learning
-In this repo are the scripts I used for my thesis in Robust Machine Learning. Training and measuring robustness against FGSM and PGD attacks with Tensorflow (Python).
+This repository is responsible for storing the source code for my Thesis in the comparison of FGSM and PGD based adversarial machine learning tried against PGD attacks, and to see whether FGSM training can be as robust against PGD attacks as PGD training while it being more efficient both in time and machine resources.
